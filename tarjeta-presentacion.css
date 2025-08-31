@@ -1,0 +1,31 @@
+body{
+  background-color: rosybrown;
+  font-family: Arial, sans serif;
+}
+/* Estilo para todos los párrafos */
+p {
+  margin: 5px 0; /* arriba y abajo 5px, lados 0 */
+}
+
+/* Quitar subrayado a los links */
+a {
+  text-decoration: none;
+}
+
+/* Tarjeta principal */
+.business-card {
+  width: 300px;
+  background-color: white; /* puedes cambiar el color */
+  padding: 20px;
+  margin: 100px auto 0 auto; /* arriba 100px, izquierda/derecha auto, abajo 0 */
+  text-align: center;
+  font-size: 16px;
+  border-radius: 10px; /* opcional, bordes redondeados */
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2); /* opcional, sombra */
+}
+
+/* Imagen de perfil */
+.profile-image {
+  max-width: 100%;
+  border-radius: 50%; /* opcional, redonda */
+}
